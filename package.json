@@ -1,0 +1,31 @@
+{
+  "name": "edupath",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Edupath - Svelte Online Courses & Education Template",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "^5.0.1",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "svelte": "^5.2.7",
+    "tailwindcss": "^3.4.15",
+    "vite": "^6.0.1"
+  },
+  "dependencies": {
+    "@tailwindcss/forms": "^0.5.9",
+    "@types/feather-icons": "^4.29.4",
+    "feather-icons": "^4.29.2",
+    "sass": "^1.81.0",
+    "svelte-countup": "^0.2.8",
+    "svelte-routing": "^2.13.0",
+    "svelte-typewriter": "^3.2.3",
+    "swiper": "^10.3.1",
+    "tiny-slider": "^2.9.4"
+  }
+}
